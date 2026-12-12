@@ -1,0 +1,9 @@
+ts	phase	decision	why	evidence	result
+2026-12-12T11:20:35Z	frame	Build an offline party release first	The next version must never put Sunday at risk	BUILD_STATE.md	Empty repository on codex/party
+2026-12-12T11:27:51Z	seed	Use the weigh-in order with both five-round bouts	The co-main is five rounds and Pasley vs Tafa changed weight	docs/card.md, tests/card.test.mjs	Verified via node --test tests/card.test.mjs
+2026-12-12T11:27:52Z	runtime	Bundle Node 24.24.0, local fonts and the QR encoder	No runtime installation or remote services can be required on Sunday	docs/credits.md	SHA-256 matched the Node archive and Windows verified its signature
+2026-12-12T11:27:52Z	score	Keep stacked 10–9 buttons and use condensed table names	Both fit at 320 and 390. The second design restores cancelled edits. The first fits Cavalcanti better.	 .lab/compare.mjs, .lab/one/320.png, .lab/two/390changed.png	Both corrected to 19–19 in Chromium. Independent same-provider reviewer agreed.
+2026-12-12T11:33:28Z	server	Persist guest answers and retries together in SQLite	A replay must not undo a later score or advance twice	tests/store.test.mjs, tests/party.test.mjs	Eight concurrent guests, restarts, late join, locks, and a second fight passed
+2026-12-12T11:33:29Z	corrections	Derive visible rounds from the active result	A mistaken finish hid saved rounds after a correction	tests/store.test.mjs	Reproduced 0 of 3 rounds, then restored all 3. Conflicting complete judge totals now rejected.
+2026-12-12T11:33:29Z	tests	Close the restarted test server before removing its temporary database	Windows holds the open SQLite file	tests/party.test.mjs	The stuck test process was stopped. The final portable run passed all 21 tests.
+2026-12-12T11:35:39Z	repository	Publish verified source checkpoints to Itskorrah/split-decision	Keep the usable release separate from work in progress	README.md	Remote was empty with main as its default branch

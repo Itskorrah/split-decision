@@ -1,0 +1,112 @@
+{
+  "id": "ufc335",
+  "title": "UFC 335",
+  "headline": "Oliveira vs Lopes",
+  "date": "Sun 13 Dec 2026",
+  "bouts": [
+    {
+      "id": "ufc335-conceicao-rojas",
+      "a": "Roque Conceição",
+      "b": "Nilson Rojas",
+      "section": "Early prelims",
+      "division": "Flyweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-hill-dyer",
+      "a": "Angela Hill",
+      "b": "Shanelle Dyer",
+      "section": "Early prelims",
+      "division": "Women's strawweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-wellmaker-yannis",
+      "a": "Malcolm Wellmaker",
+      "b": "John Yannis",
+      "section": "Early prelims",
+      "division": "Featherweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-cavalcanti-montague",
+      "a": "Jacqueline Cavalcanti",
+      "b": "Michelle Montague",
+      "section": "Early prelims",
+      "division": "Women's bantamweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-pasley-tafa",
+      "a": "Quentin Pasley",
+      "b": "Junior Tafa",
+      "section": "Prelims",
+      "division": "Catchweight 222 lb",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-gutierrez-haddon",
+      "a": "Chris Gutierrez",
+      "b": "Cody Haddon",
+      "section": "Prelims",
+      "division": "Bantamweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-hooper-padilla",
+      "a": "Chase Hooper",
+      "b": "Chris Padilla",
+      "section": "Prelims",
+      "division": "Lightweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-phillips-ewing",
+      "a": "Kyler Phillips",
+      "b": "Ethyn Ewing",
+      "section": "Prelims",
+      "division": "Bantamweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-pinas-ewert",
+      "a": "Damian Pinas",
+      "b": "Chris Ewert",
+      "section": "Main card",
+      "division": "Light heavyweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-green-gordon",
+      "a": "King Green",
+      "b": "Jared Gordon",
+      "section": "Main card",
+      "division": "Catchweight 165 lb",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-moreno-johnson",
+      "a": "Brandon Moreno",
+      "b": "Charles Johnson",
+      "section": "Main card",
+      "division": "Flyweight",
+      "rounds": 3
+    },
+    {
+      "id": "ufc335-pereira-pavlovich",
+      "a": "Alex Pereira",
+      "b": "Sergei Pavlovich",
+      "section": "Main card",
+      "division": "Heavyweight",
+      "rounds": 5
+    },
+    {
+      "id": "ufc335-oliveira-lopes",
+      "a": "Charles Oliveira",
+      "b": "Diego Lopes",
+      "section": "Main card",
+      "division": "Lightweight · BMF",
+      "rounds": 5
+    }
+  ]
+}

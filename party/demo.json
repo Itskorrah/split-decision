@@ -1,0 +1,32 @@
+{
+  "id": "demo",
+  "title": "Demo card",
+  "headline": "Rivera vs Lee",
+  "date": "Rehearsal",
+  "bouts": [
+    {
+      "id": "demo-rivera-lee",
+      "a": "Alex Rivera",
+      "b": "Jordan Lee",
+      "section": "Main card",
+      "division": "Lightweight",
+      "rounds": 1
+    },
+    {
+      "id": "demo-cruz-kim",
+      "a": "Rafa Cruz",
+      "b": "Harry Kim",
+      "section": "Main card",
+      "division": "Welterweight",
+      "rounds": 3
+    },
+    {
+      "id": "demo-davies-wilson",
+      "a": "Charlie Davies",
+      "b": "Dani Wilson",
+      "section": "Main card",
+      "division": "Featherweight",
+      "rounds": 5
+    }
+  ]
+}

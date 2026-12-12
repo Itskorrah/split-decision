@@ -1,0 +1,10 @@
+.lab/
+.runtime/
+node_modules/
+artifacts/
+*.db
+*.sqlite*
+*.log
+*.zip
+playwright-report/
+test-results/
